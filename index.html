@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Abandoned Carts</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="dashboardcontainer">
+      <div class="sidebar" id="sidebar">
+        <div class="logo">
+          <img src="./images/logo.png" alt="logo" />
+        </div>
+
+        <div class="perf-card">
+          <div class="perf-title">Today's performance</div>
+          <div class="perf-value">$8,429</div>
+          <div class="perf-small">24 carts recovered</div>
+        </div>
+
+        <nav class="nav">
+          <a class="nav-link"
+            ><i class="ri-layout-left-line"></i><span>Overview</span></a
+          >
+          <a class="nav-link active"
+            ><i class="ri-shopping-cart-line"></i
+            ><span>Abandoned Carts</span></a
+          >
+          <a class="nav-link"
+            ><i class="ri-bar-chart-box-line"></i><span>Analytics</span></a
+          >
+          <a class="nav-link"
+            ><i class="ri-user-3-line"></i><span>Customers</span></a
+          >
+          <a class="nav-link"
+            ><i class="ri-mail-line"></i><span>Email Campaigns</span></a
+          >
+          <a class="nav-link"
+            ><i class="ri-settings-3-line"></i><span>Settings</span></a
+          >
+        </nav>
+
+        <div class="sidebar-footer">
+          <small>© CartFlow</small>
+        </div>
+      </div>
+
+      <div class="main">
+        <header class="topbar">
+          <button
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-label="Toggle menu"
+            aria-expanded="true"
+          >
+            <i class="ri-menu-line"></i>
+          </button>
+
+          <div class="search-wrap">
+            <i class="ri-search-line search-icon"></i>
+            <input
+              class="search"
+              type="search"
+              placeholder="Search tickets...."
+              aria-label="Search"
+            />
+          </div>
+
+          <div class="top-actions">
+            <div class="icons">
+              <button class="icon-btn" aria-label="Notifications">
+                <i class="ri-notification-line"></i>
+              </button>
+              <button class="icon-btn" aria-label="Settings">
+                <i class="ri-settings-3-line"></i>
+              </button>
+              <div class="profile">
+                <span class="profile-name">John Doe</span>
+                <img
+                  class="avatar"
+                  src="https://i.pravatar.cc/40?img=68"
+                  alt="avatar"
+                />
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="content">
+          <section class="page-header">
+            <div>
+              <h1 class="title">
+                Abandoned Carts <span class="live">Live</span>
+              </h1>
+              <p class="subtitle">
+                Monitor and recover abandoned shopping carts in real-time
+              </p>
+            </div>
+            <div class="date-filter">
+              <button class="btn ghost">
+                <i class="ri-calendar-2-line"></i> Last 7 days
+              </button>
+            </div>
+          </section>
+
+          <section class="cards">
+            <div class="card">
+              <div class="stat-label">Total Lost Revenue</div>
+              <div class="stat-value">$45,289</div>
+              <div class="stat-sub">
+                <i class="ri-arrow-up-line up"></i> +12.5% vs last month
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="stat-label">Abandonment Rate</div>
+              <div class="stat-value">68.4%</div>
+              <div class="stat-sub">
+                <i class="ri-arrow-down-line down"></i> -3.2% vs last month
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="stat-label">Recovery Rate</div>
+              <div class="stat-value">23.8%</div>
+              <div class="stat-sub">
+                <i class="ri-arrow-up-line up"></i> +12.5% vs last month
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="stat-label">Avg Cart Value</div>
+              <div class="stat-value">$178.89</div>
+              <div class="stat-sub">
+                <i class="ri-arrow-up-line up"></i> +8.5% abandoned carts
+              </div>
+            </div>
+          </section>
+
+          <section class="table-header">
+            <h2>Active Abandoned Carts</h2>
+            <div class="table-controls">
+              <button class="link">All Status</button>
+              <button class="link">High Value</button>
+            </div>
+          </section>
+
+          <section class="table-wrap">
+            <div class="table-inner">
+              <table class="data-table" role="table">
+                <thead>
+                  <tr>
+                    <th>Customer</th>
+                    <th>Products</th>
+                    <th>Cart Value</th>
+                    <th>Time since</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="customer">
+                      <div class="cust-name">Emily Redriques</div>
+                      <small>Cust-3892</small>
+                    </td>
+                    <td>
+                      Wireless Headphones
+                      <div class="muted">Phone Case</div>
+                    </td>
+                    <td class="mon">$289.99</td>
+                    <td>2 hours ago</td>
+                    <td><span class="pill pending">Pending</span></td>
+                    <td class="actions">
+                      <button class="icon action">
+                        <i class="ri-mail-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-chat-1-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-more-2-line"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td class="customer">
+                      <div class="cust-name">Sarah Thompson</div>
+                      <small>Cust-3892</small>
+                    </td>
+                    <td>
+                      Running Shoes
+                      <div class="muted">Sport Watch</div>
+                    </td>
+                    <td class="mon">$189.50</td>
+                    <td>1 day ago</td>
+                    <td><span class="pill recovered">Recovered</span></td>
+                    <td class="actions">
+                      <button class="icon action">
+                        <i class="ri-mail-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-chat-1-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-more-2-line"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td class="customer">
+                      <div class="cust-name">Marcus Chen</div>
+                      <small>Cust-3892</small>
+                    </td>
+                    <td>
+                      Nike Air Max 270
+                      <div class="muted">+1 more</div>
+                    </td>
+                    <td class="mon">$156.00</td>
+                    <td>3 days ago</td>
+                    <td><span class="pill emailed">Emailed</span></td>
+                    <td class="actions">
+                      <button class="icon action">
+                        <i class="ri-mail-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-chat-1-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-more-2-line"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td class="customer">
+                      <div class="cust-name">David Park</div>
+                      <small>Cust-3892</small>
+                    </td>
+                    <td>
+                      Coffee Maker
+                      <div class="muted">+1 more</div>
+                    </td>
+                    <td class="mon">$345.00</td>
+                    <td>1 hour ago</td>
+                    <td><span class="pill recovered">Recovered</span></td>
+                    <td class="actions">
+                      <button class="icon action">
+                        <i class="ri-mail-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-chat-1-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-more-2-line"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td class="customer">
+                      <div class="cust-name">Alex Johnson</div>
+                      <small>Cust-3892</small>
+                    </td>
+                    <td>
+                      Gaming Mouse
+                      <div class="muted">Mouse pad</div>
+                    </td>
+                    <td class="mon">$52.00</td>
+                    <td>9 hours ago</td>
+                    <td><span class="pill pending">Pending</span></td>
+                    <td class="actions">
+                      <button class="icon action">
+                        <i class="ri-mail-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-chat-1-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-more-2-line"></i>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td class="customer">
+                      <div class="cust-name">Alex Johnson</div>
+                      <small>Cust-3892</small>
+                    </td>
+                    <td>
+                      Gaming Mouse
+                      <div class="muted">Mouse pad</div>
+                    </td>
+                    <td class="mon">$79.99</td>
+                    <td>1 day ago</td>
+                    <td><span class="pill contacted">Contacted</span></td>
+                    <td class="actions">
+                      <button class="icon action">
+                        <i class="ri-mail-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-chat-1-line"></i>
+                      </button>
+                      <button class="icon action">
+                        <i class="ri-more-2-line"></i>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="table-footer">
+              <div class="left">Showing 1-8 of 248 carts</div>
+              <div class="right pager">
+                <button class="page">Previous</button>
+                <button class="page active">1</button>
+                <button class="page">2</button>
+                <button class="page">3</button>
+                <button class="page">Next</button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
